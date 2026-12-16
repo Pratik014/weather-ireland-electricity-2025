@@ -1,0 +1,3 @@
+model,r2,mae_mw
+Linear regression,0.865,280.319
+Random forest,0.878,260.746

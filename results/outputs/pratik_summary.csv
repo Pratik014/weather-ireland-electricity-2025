@@ -1,0 +1,8 @@
+measure,value
+Sunlight vs solar generation (hourly r),0.89
+Wind vs solar generation (hourly r),-0.19
+Wind vs solar generation (monthly r),-0.86
+Summer (Jun–Jul) solar peak hour (Irish time),13
+Summer solar at peak hour (MW),487
+"Midday solar, 0–25% cloud (MW)",465.2
+"Midday solar, 90–100% cloud (MW)",260.5

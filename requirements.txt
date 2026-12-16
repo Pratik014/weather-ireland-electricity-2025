@@ -1,0 +1,14 @@
+pandas>=2.0
+numpy
+openpyxl
+requests
+sqlalchemy>=2.0
+psycopg2-binary
+pymongo
+python-dotenv
+scipy
+scikit-learn
+matplotlib
+seaborn>=0.13
+plotly>=5.24
+streamlit>=1.50

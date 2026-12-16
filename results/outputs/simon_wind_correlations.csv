@@ -1,0 +1,7 @@
+,ie_wind_generation,ie_wind_availability,wind_speed_100m_cork,wind_speed_100m_galway,wind_speed_100m_donegal,wind_speed_100m_mean
+ie_wind_generation,1.0,0.974,0.827,0.855,0.791,0.902
+ie_wind_availability,0.974,1.0,0.837,0.877,0.817,0.923
+wind_speed_100m_cork,0.827,0.837,1.0,0.763,0.656,0.876
+wind_speed_100m_galway,0.855,0.877,0.763,1.0,0.83,0.95
+wind_speed_100m_donegal,0.791,0.817,0.656,0.83,1.0,0.911
+wind_speed_100m_mean,0.902,0.923,0.876,0.95,0.911,1.0
